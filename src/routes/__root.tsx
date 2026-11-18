@@ -362,7 +362,7 @@ function SiteFooter() {
           <span>
             {COPY.footer.madeIn}{" "}
             <a
-              href="https://instagram.com/baumannzone"
+              href="https://instagram.com/baumannzone?ref=judobaixominho"
               target="_blank"
               rel="noopener noreferrer"
               className="hover:text-foreground transition-colors"
